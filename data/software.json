@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T18:49:42.843304+00:00",
+  "generated_at": "2026-11-30T19:47:39.852660+00:00",
   "repos": {
     "sarangbhagwat/nskinetics": {
       "stars": 6,
@@ -15,7 +15,7 @@
     },
     "BioSTEAMDevelopmentGroup/biosteam": {
       "stars": 282,
-      "forks": 70
+      "forks": 71
     },
     "BioSTEAMDevelopmentGroup/hensmith": {
       "stars": 0,
@@ -24,13 +24,13 @@
   },
   "packages": {
     "nskinetics": {
-      "last_month": 184
+      "last_month": 180
     },
     "biosteam": {
-      "last_month": 23590
+      "last_month": 20932
     },
     "hensmith": {
-      "last_month": 4654
+      "last_month": 4798
     }
   }
 }
